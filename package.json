@@ -1,0 +1,12 @@
+{
+  "name": "drink-ordering-system",
+  "version": "1.0.0",
+  "description": "Styled drink ordering system with Nairobi HQ and branch stock transfer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

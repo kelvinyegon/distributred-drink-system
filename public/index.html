@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drink Ordering System</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(9, 14, 34, 0.65), rgba(9, 14, 34, 0.82)),
+        linear-gradient(135deg, #0f172a, #1d4ed8, #0f172a);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .content h1 {
+      font-size: 56px;
+      margin: 0 0 18px;
+      line-height: 1.05;
+    }
+
+    .content p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #dbeafe;
+      max-width: 680px;
+    }
+
+    .highlight {
+      color: #facc15;
+      font-weight: bold;
+    }
+
+    .actions {
+      margin-top: 28px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 15px 24px;
+      border-radius: 14px;
+      font-weight: bold;
+      display: inline-block;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #22c55e;
+      color: white;
+      box-shadow: 0 12px 30px rgba(34, 197, 94, 0.25);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.12);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .panel {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(8px);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+    }
+
+    .panel h2 {
+      margin-top: 0;
+      margin-bottom: 18px;
+      color: #f8fafc;
+    }
+
+    .features {
+      display: grid;
+      gap: 14px;
+    }
+
+    .feature {
+      background: rgba(255,255,255,0.06);
+      padding: 16px;
+      border-radius: 16px;
+      border-left: 4px solid #38bdf8;
+    }
+
+    .feature strong {
+      display: block;
+      margin-bottom: 6px;
+      color: #f8fafc;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .content h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="content">
+      <h1>Distributed Drink Ordering System</h1>
+      <p>
+        A modern stock transfer platform where <span class="highlight">Nairobi acts as the headquarters</span>
+        and branches in <span class="highlight">Kisumu, Nakuru, and Mombasa</span> request drink stock.
+        Whenever a branch places an order, stock is deducted from Nairobi HQ and added to the selected branch.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="/branches.html">Open Ordering Dashboard</a>
+        <a class="btn btn-secondary" href="#about">View Features</a>
+      </div>
+    </div>
+
+    <div class="panel" id="about">
+      <h2>System Features</h2>
+      <div class="features">
+        <div class="feature">
+          <strong>HQ Based Inventory</strong>
+          Nairobi stores the main stock for Coke, Fanta, and Sprite.
+        </div>
+        <div class="feature">
+          <strong>Branch Transfers</strong>
+          Kisumu, Nakuru, and Mombasa request stock from headquarters.
+        </div>
+        <div class="feature">
+          <strong>Live Receipt Output</strong>
+          Each order produces a clear receipt with price and updated stock.
+        </div>
+        <div class="feature">
+          <strong>Lecturer Friendly Design</strong>
+          Styled layout with stock tables, order form, and order history.
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
